@@ -1,0 +1,142 @@
+KIRAN ACADEMY
+
+ABOUT US
+
+Kiran Academy provides industry-oriented training programs in:
+
+1. Generative AI
+2. Agentic AI
+3. Power BI
+4. Python
+5. Automation
+
+========================================
+
+COURSE PRICING
+
+All Courses Access: ₹100
+
+Payment Methods:
+- UPI
+- Bank Transfer
+- QR Code
+
+========================================
+
+GENERATIVE AI COURSE
+
+Duration:
+40+ Hours
+
+Topics:
+
+- Introduction to AI
+- Machine Learning Basics
+- Prompt Engineering
+- Gemini API
+- OpenAI API
+- Ollama
+- LangChain
+- RAG
+- Vector Databases
+- ChromaDB
+- Pinecone
+- Fine Tuning
+- FastAPI
+- Streamlit
+- AI Projects
+
+Projects:
+
+- Document Chatbot
+- PDF Chatbot
+- Resume Analyzer
+- Customer Support Bot
+- AI Assistant
+
+========================================
+
+AGENTIC AI COURSE
+
+Topics:
+
+- What are AI Agents
+- MCP
+- CrewAI
+- LangGraph
+- AutoGen
+- Multi-Agent Systems
+- Agent Memory
+- Tool Calling
+- Planning Agents
+- ReAct Agents
+
+Projects:
+
+- Research Agent
+- Sales Agent
+- Support Agent
+- Automation Agent
+
+========================================
+
+POWER BI COURSE
+
+Topics:
+
+- Power BI Desktop
+- Power Query
+- DAX
+- Data Modeling
+- Dashboard Development
+- KPI Reports
+- Visualization
+- Publishing Reports
+- Power BI Service
+
+Projects:
+
+- Sales Dashboard
+- Finance Dashboard
+- HR Dashboard
+
+========================================
+
+BENEFITS
+
+- Lifetime Access
+- Project Oriented Learning
+- Practical Examples
+- Course Notes
+- Interview Questions
+- Resume Preparation
+- Community Support
+
+========================================
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: Course Price?
+A: ₹100
+
+Q: Lifetime Access Available?
+A: Yes
+
+Q: Projects Included?
+A: Yes
+
+Q: Certificate Available?
+A: Yes
+
+========================================
+
+CONTACT DETAILS
+
+YouTube Channel:
+Kiran Academy
+
+WhatsApp:
+7013340037
+
+Email:
+kadapalakirankumarreddy@143gmail.com
